@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
+  "title": "Hearts",
+  "description": "Play the classic trick-taking card game against three computer opponents. Dodge hearts and the Queen of spades. Free Hearts in your browser.",
+  "about": "Hearts is one of the best-loved card games in the world, and here you play it at a table with three computer opponents. Every hand starts with all 52 cards dealt, thirteen each, and the aim is simple: take as few points as possible.\n\nEach heart you win in a trick costs you one point, and the Queen of spades costs thirteen. Before each hand you pass three cards to another player, rotating left, right and across, with one hand in four kept as it is. The player with the Two of clubs leads the first trick; everyone must follow suit if they can, and hearts cannot be led until someone has discarded one.\n\nThere is a twist: if you manage to take every heart and the Queen, you shoot the moon and all your opponents get 26 points instead. The game ends when someone reaches 50 or 100 points, and the lowest score wins.",
+  "howToPlay": "Tap three cards and press Pass to give them away. Then tap a card to play it; cards you cannot play are dimmed. Follow the suit that was led if you can. Avoid winning tricks with hearts or the Queen of spades, because they add to your score.",
+  "controls": [
+    {
+      "input": "Tap / Click",
+      "action": "Select or play a card"
+    },
+    {
+      "input": "Enter",
+      "action": "Pass the selected cards"
+    },
+    {
+      "input": "Esc / P",
+      "action": "Pause"
+    }
+  ],
+  "tips": [
+    "Pass away the Queen, King and Ace of spades unless you hold many low spades.",
+    "Empty a suit early so you can discard hearts and the Queen on other tricks.",
+    "Keep low cards to duck under high ones later in the hand.",
+    "Watch who is collecting hearts: someone may be trying to shoot the moon."
+  ],
+  "faq": [
+    {
+      "question": "Is Hearts free to play?",
+      "answer": "Yes. Hearts is free and runs in your browser with no download or account."
+    },
+    {
+      "question": "What does shooting the moon mean?",
+      "answer": "If one player takes all thirteen hearts and the Queen of spades in a hand, that player scores zero and every other player scores 26."
+    },
+    {
+      "question": "When can I lead a heart?",
+      "answer": "Only after hearts are broken, meaning someone has discarded a heart on an earlier trick, or when you have nothing but hearts left."
+    }
+  ],
+  "category": "Card",
+  "tags": [
+    "hearts",
+    "card game",
+    "trick taking",
+    "cards",
+    "queen of spades"
+  ],
+  "author": "PewPlay",
+  "playMode": "SinglePlayer",
+  "orientation": "any",
+  "cover": "cover.jpg",
+  "screenshots": [
+    "screenshots/1.jpg",
+    "screenshots/2.jpg",
+    "screenshots/3.jpg"
+  ],
+  "added": "2026-12-01",
+  "draft": false
+}

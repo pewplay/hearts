@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hearts</title>
+  <link rel="stylesheet" href="style.css">
+  <style>:root { --bg: #5a1f2b; --accent: #ff5a6e; }</style>
+</head>
+<body>
+  <main id="game-container">
+    <canvas id="game" aria-label="Hearts game area"></canvas>
+
+    <div class="topbar">
+      <button id="pause-btn" class="icon-btn" type="button" aria-label="Pause"></button>
+      <button id="mute-btn" class="icon-btn" type="button" aria-label="Mute"></button>
+    </div>
+
+    <!-- Menu / pausa / fine partita -->
+    <div id="overlay" class="overlay">
+      <div class="overlay-content">
+        <h1 id="overlay-title"></h1>
+        <p id="overlay-text"></p>
+        <div id="overlay-choices"></div>
+        <div id="overlay-buttons"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Percorsi SEMPRE relativi: il gioco viene pubblicato in /<nome-repo>/play/ -->
+  <script>window.PP_INFO = {"howToPlay": "Tap three cards and press Pass to give them away. Then tap a card to play it; cards you cannot play are dimmed. Follow the suit that was led if you can. Avoid winning tricks with hearts or the Queen of spades, because they add to your score.", "controls": [{"input": "Tap / Click", "action": "Select or play a card"}, {"input": "Enter", "action": "Pass the selected cards"}, {"input": "Esc / P", "action": "Pause"}], "tips": ["Pass away the Queen, King and Ace of spades unless you hold many low spades.", "Empty a suit early so you can discard hearts and the Queen on other tricks.", "Keep low cards to duck under high ones later in the hand.", "Watch who is collecting hearts: someone may be trying to shoot the moon."]};</script>
+  <script src="kit.js"></script>
+  <script src="art.js"></script>
+  <script src="cards.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
