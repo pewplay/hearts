@@ -795,6 +795,48 @@
   });
 
   /* ---------- online: host arbitrates (turn-based) ---------- */
+  /* Firebase RTDB deletes null and empty arrays/objects and stores
+     arrays as numeric-key objects: normalize everything received in
+     relay before use (indices preserved, position matters). */
+  function asArray(v) {
+    if (Array.isArray(v)) return v;
+    if (v && typeof v === 'object') {
+      var out = [];
+      Object.keys(v).forEach(function (k) { out[+k] = v[k]; });
+      for (var i = 0; i < out.length; i++) if (!(i in out)) out[i] = null;
+      return out;
+    }
+    return [];
+  }
+  function asNums(v) {
+    var a = asArray(v), out = [0, 0, 0, 0];
+    for (var i = 0; i < 4; i++) out[i] = typeof a[i] === 'number' ? a[i] : 0;
+    return out;
+  }
+  function normalizeSnapshot(snap) {
+    snap.guestHand = asArray(snap.guestHand).filter(Boolean);
+    snap.counts = asNums(snap.counts);
+    snap.scores = asNums(snap.scores);
+    snap.takenPts = asNums(snap.takenPts);
+    snap.trick = asArray(snap.trick).filter(Boolean);
+    snap.received = asArray(snap.received).filter(Boolean);
+    snap.winners = snap.winners ? asArray(snap.winners).filter(function (w) {
+      return typeof w === 'number';
+    }) : null;
+    if (snap.end) snap.end.handPts = asNums(snap.end.handPts);
+    else snap.end = null;
+    snap.last = snap.last || null;
+    snap.turn = typeof snap.turn === 'number' ? snap.turn : 0;
+    snap.handNo = typeof snap.handNo === 'number' ? snap.handNo : 0;
+    snap.target = typeof snap.target === 'number' ? snap.target : 50;
+    snap.phase = snap.phase || 'pass';
+    snap.passDir = snap.passDir || 'left';
+    snap.broken = !!snap.broken;
+    snap.firstTrick = !!snap.firstTrick;
+    snap.myPassDone = !!snap.myPassDone;
+    snap.matchOver = !!snap.matchOver;
+    return snap;
+  }
   function snapshot() {
     var guest = 2 - hostSeat;
     return {
@@ -813,7 +855,7 @@
   function hostReceive(m) {
     if (!room || !room.isHost || !S) return;
     var guest = 2 - hostSeat;
-    if (m.k === 'pass') applyPass(guest, m.cards);       // validates cards
+    if (m.k === 'pass') applyPass(guest, asArray(m.cards)); // validates cards
     else if (m.k === 'play') applyPlay(guest, m.card);   // validates turn/legal
     else if (m.k === 'next') { hidePanel(); nextHand(); }
     else if (m.k === 'again') { againPeer = true; checkRematch(); }
@@ -823,7 +865,7 @@
     if (room && room.isHost) { appliedSeq = snap.seq; return; }  // host is authoritative
     var wasEnd = G && G.phase === 'end', wasMatch = G && G.matchOver;
     var prevLast = G && G.last ? JSON.stringify(G.last) : '';
-    appliedSeq = snap.seq; G = snap; localLock = false;
+    appliedSeq = snap.seq; G = normalizeSnapshot(snap); localLock = false;
     hostSeat = snap.hostSeat; mySeat = snap.guestSeat; viewer = mySeat;
     if (snap.last && JSON.stringify(snap.last) !== prevLast) {
       if (snap.last.kind === 'play') sCard();
