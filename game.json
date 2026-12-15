@@ -1,17 +1,21 @@
 {
   "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
   "title": "Hearts",
-  "description": "Play the classic trick-taking card game against three computer opponents. Dodge hearts and the Queen of spades. Free Hearts in your browser.",
-  "about": "Hearts is one of the best-loved card games in the world, and here you play it at a table with three computer opponents. Every hand starts with all 52 cards dealt, thirteen each, and the aim is simple: take as few points as possible.\n\nEach heart you win in a trick costs you one point, and the Queen of spades costs thirteen. Before each hand you pass three cards to another player, rotating left, right and across, with one hand in four kept as it is. The player with the Two of clubs leads the first trick; everyone must follow suit if they can, and hearts cannot be led until someone has discarded one.\n\nThere is a twist: if you manage to take every heart and the Queen, you shoot the moon and all your opponents get 26 points instead. The game ends when someone reaches 50 or 100 points, and the lowest score wins.",
-  "howToPlay": "Tap three cards and press Pass to give them away. Then tap a card to play it; cards you cannot play are dimmed. Follow the suit that was led if you can. Avoid winning tricks with hearts or the Queen of spades, because they add to your score.",
+  "description": "Classic Hearts against three computer opponents, a friend across the table, or online. Dodge hearts and the Queen of spades, free in your browser.",
+  "about": "Hearts is one of the best-loved card games in the world, played here at a burgundy table with four seats. Every hand starts with all 52 cards dealt, thirteen each, and the aim is simple: take as few points as possible.\n\nEach heart you win in a trick costs you one point, and the Queen of spades costs thirteen. Before each hand you pass three cards to another player, rotating left, right and across, with one hand in four kept as it is. The player with the Two of clubs leads the first trick; everyone must follow suit if they can, no points may fall on the first trick if a safe card exists, and hearts cannot be led until someone has discarded one.\n\nThere is a twist: if you manage to take every heart and the Queen, you shoot the moon and all your opponents get 26 points instead. The game ends when someone reaches 50 (Short) or 100 (Standard) points, and the lowest score wins. Play against Ava, Leo and Mia at Easy, Normal or Sharp level, sit across from a friend on the same device with Ava and Leo filling the table, or play online with a code or a quick match.",
+  "howToPlay": "Tap three cards and press Pass to give them away; cards you receive are marked new. Then tap a card to play it; cards you cannot play are dimmed and tapping one explains why. Follow the suit that was led if you can. Avoid winning tricks with hearts or the Queen of spades, because they add to your score. With two players on one device, pass it when the screen asks so hands stay hidden; online, share a code or use quick match.",
   "controls": [
     {
       "input": "Tap / Click",
-      "action": "Select or play a card"
+      "action": "Select cards to pass, or play a card"
     },
     {
       "input": "Enter",
-      "action": "Pass the selected cards"
+      "action": "Pass the three selected cards"
+    },
+    {
+      "input": "Arrow keys + Enter",
+      "action": "Choose and play a card"
     },
     {
       "input": "Esc / P",
@@ -36,6 +40,10 @@
     {
       "question": "When can I lead a heart?",
       "answer": "Only after hearts are broken, meaning someone has discarded a heart on an earlier trick, or when you have nothing but hearts left."
+    },
+    {
+      "question": "Can I play Hearts against a friend?",
+      "answer": "Yes. Choose 2 players to sit across from each other on the same device, with Ava and Leo filling the other seats and hands hidden between turns, or choose Online to play a friend with a six-character code or a quick match. Your hand is never shown to your rival."
     }
   ],
   "category": "Card",
@@ -44,16 +52,17 @@
     "card game",
     "trick taking",
     "cards",
-    "queen of spades"
+    "queen of spades",
+    "multiplayer"
   ],
   "author": "PewPlay",
-  "playMode": "SinglePlayer",
+  "playMode": "Both",
   "orientation": "any",
-  "cover": "cover.jpg",
+  "cover": "cover.png",
   "screenshots": [
-    "screenshots/1.jpg",
-    "screenshots/2.jpg",
-    "screenshots/3.jpg"
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png"
   ],
   "added": "2026-12-01",
   "draft": false
