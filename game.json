@@ -1,16 +1,16 @@
 {
   "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
   "title": "Hearts",
-  "description": "Classic Hearts against three computer opponents, a friend across the table, or online. Dodge hearts and the Queen of spades, free in your browser.",
-  "about": "Hearts is one of the best-loved card games in the world, played here at a burgundy table with four seats. Every hand starts with all 52 cards dealt, thirteen each, and the aim is simple: take as few points as possible.\n\nEach heart you win in a trick costs you one point, and the Queen of spades costs thirteen. Before each hand you pass three cards to another player, rotating left, right and across, with one hand in four kept as it is. The player with the Two of clubs leads the first trick; everyone must follow suit if they can, no points may fall on the first trick if a safe card exists, and hearts cannot be led until someone has discarded one.\n\nThere is a twist: if you manage to take every heart and the Queen, you shoot the moon and all your opponents get 26 points instead. The game ends when someone reaches 50 (Short) or 100 (Standard) points, and the lowest score wins. Play against Ava, Leo and Mia at Easy, Normal or Sharp level, sit across from a friend on the same device with Ava and Leo filling the table, or play online with a code or a quick match.",
-  "howToPlay": "Tap three cards and press Pass to give them away; cards you receive are marked new. Then tap a card to play it; cards you cannot play are dimmed and tapping one explains why. Follow the suit that was led if you can. Avoid winning tricks with hearts or the Queen of spades, because they add to your score. With two players on one device, pass it when the screen asks so hands stay hidden; online, share a code or use quick match.",
+  "description": "Classic Hearts at a burgundy table against three computer opponents, a friend across the table, or online. Dodge hearts and the Queen of spades — free in your browser.",
+  "about": "Hearts is one of the best-loved card games in the world, played here at a burgundy table with a gold ring and four seats. Every hand starts with all 52 cards dealt, thirteen each, and the aim is simple: take as few points as possible. All four scores sit big in the scoreboard at the top centre, with the mode and whose turn it is at the top left.\n\nEach heart you win in a trick costs you one point, and the Queen of spades costs thirteen. Before each hand you pass three cards to another player, rotating left, right and across, with one hand in four kept as it is. The player with the Two of clubs leads the first trick; everyone must follow suit if they can, no points may fall on the first trick if a safe card exists, and hearts cannot be led until someone has discarded one.\n\nThere is a twist: if you manage to take every heart and the Queen, you shoot the moon and all your opponents get 26 points instead. The game ends when someone reaches 50 (Short) or 100 (Standard) points, and the lowest score wins. Play against Ava, Leo and Mia at Easy, Normal or Sharp level, sit across from a friend on the same device with Ava and Leo filling the table, or play online with a code or a quick match — your hand is never shown to your rival, and a mini ping readout sits at the bottom left. The red button at the top right switches fullscreen on and off from inside the game, in the menu too.",
+  "howToPlay": "Tap three cards and press Pass to give them away; cards you receive are marked new. Then tap a card to play it; cards you cannot play are dimmed and tapping one explains why. Follow the suit that was led if you can. Avoid winning tricks with hearts or the Queen of spades, because they add to your score — all four scores are shown big at the top, and the lowest score wins when someone reaches 50 or 100. With two players on one device, pass it when the screen asks so hands stay hidden; online, share a code or use quick match, and the mini ping sits bottom-left. The red button top-right toggles fullscreen (also in the menu); Esc leaves fullscreen first, then pauses.",
   "controls": [
     {
-      "input": "Tap / Click",
+      "input": "Tap / Click a card",
       "action": "Select cards to pass, or play a card"
     },
     {
-      "input": "Enter",
+      "input": "Pass button / Enter",
       "action": "Pass the three selected cards"
     },
     {
@@ -19,14 +19,20 @@
     },
     {
       "input": "Esc / P",
-      "action": "Pause"
+      "action": "Pause (Esc leaves fullscreen first)"
+    },
+    {
+      "input": "Red button, top right",
+      "action": "Fullscreen on/off, also from the menu"
     }
   ],
   "tips": [
     "Pass away the Queen, King and Ace of spades unless you hold many low spades.",
     "Empty a suit early so you can discard hearts and the Queen on other tricks.",
     "Keep low cards to duck under high ones later in the hand.",
-    "Watch who is collecting hearts: someone may be trying to shoot the moon."
+    "Watch who is collecting hearts: someone may be trying to shoot the moon.",
+    "Online, the small ping at the bottom left shows how fast your connection is.",
+    "On a phone, tap the red button top right for fullscreen; tap it again to come back out."
   ],
   "faq": [
     {
@@ -43,7 +49,11 @@
     },
     {
       "question": "Can I play Hearts against a friend?",
-      "answer": "Yes. Choose 2 players to sit across from each other on the same device, with Ava and Leo filling the other seats and hands hidden between turns, or choose Online to play a friend with a six-character code or a quick match. Your hand is never shown to your rival."
+      "answer": "Yes. Choose 2 players to sit across from each other on the same device, with Ava and Leo filling the other seats and hands hidden between turns, or choose Online to play a friend with a six-character code or a quick match. Your hand is never shown to your rival, and a mini ping readout sits at the bottom left."
+    },
+    {
+      "question": "Can I play Hearts on a phone or tablet?",
+      "answer": "Yes. Just tap the cards: the burgundy table fits portrait and landscape, scores stay big at the top, and the red button top-right opens fullscreen."
     }
   ],
   "category": "Card",
